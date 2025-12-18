@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Golden Horn Future Center</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,500;1,600&family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="icon-192.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<header class="top-menu">
+  <div class="logo">
+    <span class="gold">GOLDEN HORN</span>
+    <span class="sub">FUTURE CENTER</span>
+  </div>
+
+  <nav class="menu-boxes">
+    <button onclick="goPage(0)">HOME</button>
+    <button onclick="goPage(1)">ABOUT</button>
+    <button onclick="goPage(2)">LOCATION</button>
+    <button onclick="goPage(3)">CONTACT</button>
+  </nav>
+</header>
+
+<div class="slider">
+
+  <!-- HOME -->
+  <section class="page home">
+    <div class="overlay">
+      <h1>Sporun, Lüksün ve Teknolojinin<br>Buluştuğu Yer</h1>
+    </div>
+  </section>
+
+  <!-- ABOUT  -->
+  <section class="page about">
+    <div class="content split">
+      <div class="line"></div>
+      <div class="text">
+        <p>
+          Golden Horn Future Center; 2000 m² kapalı alana sahip, iki katlı,
+          yüksek tavanlı, siyah–altın temalı, ileri teknolojiyle donatılmış
+          bir spor ve sağlıklı yaşam merkezidir.
+        </p>
+        <ul>
+          <li>Restaurant & Smoothie Bar</li>
+          <li>Fitness, yüzme havuzu, dövüş sporları, basketbol</li>
+          <li>Pilates, Zumba, Salsa grup dersleri</li>
+          <li>VR sanal gerçeklik spor ve eğlence alanı</li>
+          <li>Çocuk oyun alanı ve tırmanma duvarı</li>
+          <li>Fizyoterapi, spa, diyetisyen ve laboratuvar</li>
+          <li>Uzay kapsül otel konsepti</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATION  -->
+  <section class="page location">
+    <div class="location-wrapper">
+      <div class="map-area">
+        <img src="location.jpg" alt="Harita">
+      </div>
+
+      <div class="location-text">
+        <h2>Merkezi & Prestijli Konum</h2>
+        <p>
+          Golden Horn Future Center,ulaşımı kolay ve yüksek görünürlüğe sahip seçkin bir lokasyonda
+          konumlanmaktadır.
+        </p>
+        <p>
+          Sosyal yaşam alanları, otoparklar ve ticari merkezlerle entegre yapısı
+          sayesinde spor ve yaşamı tek noktada birleştirir.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT  -->
+  <section class="page contact">
+    <div class="contact-box">
+      <h2>İletişim</h2>
+
+      <div class="form">
+        <input type="text" placeholder="Ad Soyad">
+        <input type="email" placeholder="E-posta">
+        <textarea placeholder="Mesajınız"></textarea>
+        <button>Gönder</button>
+      </div>
+
+      <div class="team">
+        <span>Cemil Tuna</span>
+        <span>Aleyna Ayşenur Özen</span>
+        <span>Hatice Uğuz</span>
+        <span>Berkan Ayar</span>
+        <span>Yağız Tarakçı</span>
+        <span>Atakan Elçi</span>
+        <span>Selin Bilgi</span>
+        <span>Emir Demirkaya</span>
+        <span>Can Öztürk</span>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<div class="dots">
+  <span onclick="goPage(0)" class="active"></span>
+  <span onclick="goPage(1)"></span>
+  <span onclick="goPage(2)"></span>
+  <span onclick="goPage(3)"></span>
+</div>
+
+<script src="script.js"></script>
+<script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("service-worker.js");
+}
+</script>
+</body>
+</html>
